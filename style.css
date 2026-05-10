@@ -1,0 +1,22 @@
+body {
+    background-image: linear-gradient(to left, rgb(0, 213, 255), rgb(29, 127, 247))
+}
+
+.header {
+    background-color: aqua;
+}
+
+.main-container {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.button-centering {
+    margin-left: 50%;
+    margin-top: 2rem;
+}
+
+.size-control {
+    margin: 20px;
+}

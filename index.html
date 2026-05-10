@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Counter</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar header">
+        <div class="container-fluid">
+            <h1 class="navbar-brand mb-0 h1 mx-auto">🔥Calculate Your Calorie Burn🔥</h1>
+        </div>
+    </nav>
+    <main class="main-container">
+            <div class="card" style="width: 18rem;">
+  <img src="images/running-man.webp" class="card-img-top" alt="🏃‍♂️💨">
+  <div class="card-body">
+    <h5 class="card-title">Distance</h5>
+    <p class="card-text">Enter your distance from today!</p>
+  </div>
+  <div class="input-group input-group-sm mb-3">
+  <input id="distance" placeholder="Distance(km)" type="number" class="form-control size-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm">
+</div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="images/weigh-machine.webp" class="card-img-top" alt="⚖️">
+  <div class="card-body">
+    <h5 class="card-title">Weight</h5>
+    <p class="card-text">Enter your weight!</p>
+  </div>
+  <div class="input-group input-group-sm mb-3">
+  <input id="weight" placeholder="Weight" type="number" class="form-control size-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm">
+</div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="images/stopwatch.webp" class="card-img-top" alt="⏱️">
+  <div class="card-body">
+    <h5 class="card-title">Time</h5>
+    <p class="card-text">Enter your work out time!</p>
+  </div>
+  <div class="input-group input-group-sm mb-3">
+  <input id="time" placeholder="Time(min)" type="number" class="form-control size-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm">
+</div>
+</div>
+
+    </main>
+    <!-- Button trigger modal -->
+<button id="calculate" type="button" class="btn button-centering btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+Calculate
+</button>
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">You burnt...</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h1 id="calories">200 Calories!🔥</h1>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
